@@ -7,8 +7,8 @@
 <body>
    <center><h1>İş Başvuru Formu </h1></center>
    <form method="get" action="sonuc.php">
-      <input type="text" name="isim" placeholder="isminizi giriniz">
-      <input type="text" name="soyisim" placeholder="soyisminizi giriniz"><br>
+      <input type="text" name="ad" placeholder="adınızı giriniz">
+      <input type="text" name="soyad" placeholder="soyadınızı giriniz"><br>
       <input type="text" name="il" placeholder="il giriniz">
       <input type="text" name="ilçe" placeholder="ilçe giriniz"><br>
       <input type="text" name="adres" placeholder="adres giriniz">

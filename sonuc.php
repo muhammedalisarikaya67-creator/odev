@@ -19,8 +19,8 @@
         $veriler = $_GET; 
         }
 
-    echo "<strong>İsim: </strong>" . $veriler["isim"] . "<br>";
-    echo "<strong>Soyisim: </strong>" . $veriler["soyisim"] . "<br>";
+    echo "<strong>ad: </strong>" . $veriler["ad"] . "<br>";
+    echo "<strong>Soyad: </strong>" . $veriler["soyad"] . "<br>";
     echo "<strong>İl: </strong>" . $veriler["il"] . "<br>";
     echo "<strong>İlçe: </strong>" . $veriler["ilçe"] . "<br>";
     echo "<strong>Adres: </strong>" . $veriler["adres"] . "<br>";
